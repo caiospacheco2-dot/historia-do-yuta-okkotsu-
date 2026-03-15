@@ -53,18 +53,347 @@ A "Casca" Atual: A Rika que vemos hoje no mangá (após o filme 0) é tecnicamen
 <!--feed-->
 <section>
     <h2>me invie seu feedback</h2>
-    <form > 
+    <form >
+       
         <label for="name">Nome</label>
-        <input type="text" id="name" name="name">
+        <input type="text" id="name" name="name"placeholder="digite aqui!!"> <br>
         <label for="email">email</label>
-        <input type="text" id="email" name="email">
-        <label for="comentarios">c</label>
-        <textarea id="comentarios" name="comentario">
+        <input type="text" id="email" name="email"placeholder="digite aqui!!"> <br>
+        <label for="comentarios">comentario</label>
+        <input type="text" id="comentarios" name="comentarios" placeholder="digite aqui!!">
+         <br>
+            
+         <section>
+            <section class="tecnicas">
+    <h2 style="color: #bb86fc; text-align: center;">Técnicas Copiadas (Rika Storage)</h2>
+    <div class="grid-tecnicas">
+        <div class="card">
+            <h3>Fala Amaldiçoada</h3>
+            <p>Original: Toge Inumaki</p>
+            <span>"Exploda!"</span>
+        </div>
+        <div class="card">
+            <h3>Shikigamis de Cabelo</h3>
+            <p>Original: Dhruv Lakdawalla</p>
+            <span>Corta o espaço ao redor.</span>
+        </div>
+        <div class="card">
+            <h3>Manipulação do Céu</h3>
+            <p>Original: Takako Uro</p>
+            <span>Transforma o céu em superfície.</span>
+        </div>
+    </div>
+</section>
+
+<style>
+.grid-tecnicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.card {
+    background: #1a1a1a;
+    border: 2px solid #4a148c;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+    text-align: center;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #bb86fc;
+}
+.card h3 { color: #bb86fc; }
+.card span { font-style: italic; color: #888; }
+</style>
+
+         </section>
+         <section>
+            <section class="energia">
+    <h2 style="color: white; text-align: center;">Níveis de Energia Amaldiçoada</h2>
+    <div class="barra-container">
+        <p>Yuta Okkotsu (Imensa)</p>
+        <div class="barra-fundo"><div class="barra-progresso" style="width: 100%; background: #4a148c;"></div></div>
+        
+        <p>Satoru Gojo (Eficiente)</p>
+        <div class="barra-fundo"><div class="barra-progresso" style="width: 60%; background: #00bcd4;"></div></div>
+        
+        <p>Yuji Itadori (Alta)</p>
+        <div class="barra-fundo"><div class="barra-progresso" style="width: 30%; background: #e91e63;"></div></div>
+    </div>
+</section>
+
+<style>
+.barra-container { max-width: 500px; margin: 0 auto; color: white; padding: 20px; }
+.barra-fundo { background: #333; height: 10px; border-radius: 5px; margin-bottom: 15px; overflow: hidden; }
+.barra-progresso { height: 100%; border-radius: 5px; transition: 1s ease-in-out; }
+</style>
+
+         </section>
+         <section>
+            <section class="segredos">
+    <div class="aviso-box">
+        <h3>ARQUIVO CONFIDENCIAL: CLÃ SUGAWARA</h3>
+        <ul>
+            <li><strong>Linhagem:</strong> Yuta e Gojo são primos distantes.</li>
+            <li><strong>A Maldição:</strong> Rika não o amaldiçoou, ele a prendeu pelo amor.</li>
+            <li><strong>Ancestralidade:</strong> Descendente de Michizane Sugawara, um dos 3 grandes espíritos vingativos do Japão.</li>
+        </ul>
+    </div>
+</section>
+
+<style>
+.aviso-box {
+    background: #000;
+    border: 2px dashed #f44336;
+    color: #f44336;
+    padding: 20px;
+    max-width: 600px;
+    margin: 40px auto;
+    font-family: 'Courier New', Courier, monospace;
+}
+.aviso-box h3 { text-align: center; text-transform: uppercase; }
+.aviso-box ul { list-style: "⚠ "; }
+.aviso-box li { margin-bottom: 10px; color: #fff; }
+</style>
+
+         </section>
+         <section>
+            <!-- Coloque isso logo após a tag <body> -->
+<div class="energia-fundo"></div>
+
+<style>
+.energia-fundo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Fica atrás de tudo */
+    background: radial-gradient(circle at 50% 50%, #1a0033, #000);
+    overflow: hidden;
+}
+
+.energia-fundo::after {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: url('https://www.transparenttextures.com'); /* Textura de fumaça */
+    opacity: 0.3;
+    animation: fumaça-move 20s linear infinite;
+}
+
+@keyframes fumaça-move {
+    from { transform: translate(-10%, -10%) rotate(0deg); }
+    to { transform: translate(10%, 10%) rotate(5deg); }
+}
+</style>
+
+         </section>
+         <section>
+            <div class="anel-container">
+    <button class="botao-anel" onclick="alert('Rika... me empreste o seu poder!')">💍</button>
+    <p>Ativar 5 Minutos</p>
+</div>
+
+<style>
+.anel-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    text-align: center;
+    color: #bb86fc;
+    font-size: 12px;
+}
+.botao-anel {
+    background: none;
+    border: 2px solid #bb86fc;
+    font-size: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 15px #4a148c;
+    transition: 0.3s;
+}
+.botao-anel:hover { transform: scale(1.2); box-shadow: 0 0 30px #bb86fc; }
+</style>
+
+         </section>
+         <section>
+            <section style="text-align: center; margin-top: 50px;">
+    <h2 style="color: #bb86fc;">Aliados de Grau Especial</h2>
+    <div style="display: flex; justify-content: center; gap: 30px;">
+        <div class="aliado">
+            <div class="foto-circulo" style="background-image: url('link-da-foto-gojo.jpg');"></div>
+            <p>Gojo (Mentor)</p>
+        </div>
+        <div class="aliado">
+            <div class="foto-circulo" style="background-image: url('link-da-foto-maki.jpg');"></div>
+            <p>Maki (Parceira)</p>
+        </div>
+    </div>
+</section>
+
+<style>
+.foto-circulo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #4a148c;
+    background-size: cover;
+    background-position: center;
+}
+.aliado p { color: white; margin-top: 10px; }
+</style>
+
+         </section>
+         <section>
+            <div class="relatorio-missao">
+    <h3>📜 Registro de Extermínio: Okkotsu Yuta</h3>
+    <p><strong>Vs Suguru Geto:</strong> Sucesso (Espírito Vingativo Libertado)</p>
+    <p><strong>Vs Kurourushi:</strong> Sucesso (Uso de Energia Reversa)</p>
+    <p><strong>Vs Ryomen Sukuna:</strong> <span style="color: red;">[DADOS RESTRITOS]</span></p>
+</div>
+
+<style>
+.relatorio-missao {
+    background: #111;
+    border-left: 4px solid #4a148c;
+    padding: 20px;
+    max-width: 500px;
+    margin: 40px auto;
+    font-family: 'Courier New', monospace;
+    color: #0f0; /* Estilo computador antigo */
+}
+</style>
+
+         </section>
+         <section>
+            <!-- Coloque logo após o <body> -->
+<div class="background-smoke">
+    <div class="smoke-layer layer-1"></div>
+    <div class="smoke-layer layer-2"></div>
+</div>
+
+<style>
+/* 1. O fundo base do site (Preto Profundo) */
+body {
+    background-color: #050505;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* 2. O container da fumaça */
+.background-smoke {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Fica atrás de tudo */
+    background: #000;
+    overflow: hidden;
+}
+
+/* 3. Criando a "Nuvem" de Energia Amaldiçoada */
+.smoke-layer {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    top: -50%;
+    left: -50%;
+    background: radial-gradient(circle at center, rgba(74, 20, 140, 0.4) 0%, transparent 70%);
+    filter: blur(80px); /* Deixa a cor esfumaçada */
+    opacity: 0.5;
+}
+
+/* 4. Animações de movimento diferentes para cada camada */
+.layer-1 {
+    animation: move-smoke 15s linear infinite;
+}
+
+.layer-2 {
+    background: radial-gradient(circle at center, rgba(138, 43, 226, 0.3) 0%, transparent 60%);
+    animation: move-smoke 25s linear infinite reverse;
+    opacity: 0.3;
+}
+
+@keyframes move-smoke {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    50% { transform: translate(10%, 5%) rotate(5deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+}
+</style>
+
+         </section>
+         <section>
+            <h1 class="yuta-titulo-rgb">OKKOTSU YUTA: O FEITICEIRO PRODÍGIO</h1>
+
+<style>
+.yuta-titulo-rgb {
+    font-size: 60px;
+    font-family: 'Arial Black', sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    
+    /* 1. Criando o degradê colorido */
+    background: linear-gradient(to right, #ff0000, #ff00ff, #0000ff, #00ffff, #00ff00, #ffff00, #ff0000);
+    background-size: 400% 400%; /* Faz o degradê ficar "gigante" para ele poder correr */
+    
+    /* 2. O PULO DO GATO: Prender o fundo dentro do texto */
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    /* 3. Deixar a cor da letra transparente para o fundo aparecer */
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+
+    /* 4. A Animação que faz as cores girarem */
+    animation: mover-rgb 5s linear infinite;
+}
+
+@keyframes mover-rgb {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+</style>
+
+         </section>
+         <section>
+            <div class="anel-container">
+   
+    <button class="botao-anel" id="meuAnel" onclick="ativarModoRika()">💍</button>
+    <p id="status-rika">Modo Normal</p>
+</div>
+
+         </section>
+         <form id="meuForm">
+    <label for="name">Nome</label>
+    <input type="text" id="name" name="name">
+    
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email">
+    
+    <label for="comentarios">Comentários</label>
+    <textarea id="comentarios" name="comentario"></textarea>
+
+    <!-- O segredo está no type="button" e na função enviarComentario -->
+    <button type="button" onclick="enviarComentario()">Enviar Energia 💍</button>
+</form>
+
+<!-- Lugar onde o comentário vai aparecer na tela -->
+<div id="lista-comentarios" style="margin-top: 20px; color: white;"></div>
+
     </form>
+    
+    
 </section>
 
 </footer>
-    <main> </main>
+    <main> Este site tem direitos reservados a yuta okkotsu, e foi criado por mim, para falar sobre a historia de yuta okkotsu, espero que gostem!!
+    </main>
 
 </section>
 

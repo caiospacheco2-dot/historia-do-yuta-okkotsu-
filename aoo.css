@@ -4,3 +4,79 @@ body
      color: rgb(115, 255, 0);
    
 }
+header
+{
+    background-color: rgb(10, 10, 10);
+    color: rgb(115, 255, 0);
+    padding: 20px;
+    border-radius: 10px;
+}
+h1
+{
+    font-size: 36px;
+    margin: 0;
+    margin: 9px;
+}
+button
+{
+    background-color: rgb(252, 252, 252);
+    color: rgb(30, 255, 0);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+h2{
+    color: #0ae91de8;
+    box-sizing: border-box;
+    background-color: rgb(9, 77, 20);
+    padding: 20px;
+    border-radius: 10px;
+
+}
+details
+{
+    background-color: rgb(159, 235, 182);
+    color: rgba(23, 48, 2, 0.363);
+    padding: 20px;
+    border-radius: 10px;
+}
+summary
+{color: #062c02e8;}
+main
+{
+    background-color: rgb(9, 77, 20);
+    color: rgb(115, 255, 0);
+    padding: 20px;
+    border-radius: 10px;
+}
+.card-yuta {
+    border: 3px solid; /* Define que tem uma borda */
+    border-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet) 1;
+    animation: rgb-borda 3s linear infinite;
+}
+
+@keyframes rgb-borda {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+/* Estilo quando o modo Rika estiver ATIVO */
+body.modo-rika-ativo {
+    background-color: #2d004d !important; /* Fundo roxo escuro */
+    transition: 0.5s;
+}
+
+body.modo-rika-ativo .yuta-titulo-rgb {
+    filter: drop-shadow(0 0 20px #fff); /* Brilho extra no título */
+}
+
+/* Animação de pulsar o anel quando ativo */
+.ativo-pulsar {
+    animation: pulsar-anel 1s infinite alternate;
+    border-color: white !important;
+}
+
+@keyframes pulsar-anel {
+    from { box-shadow: 0 0 10px #bb86fc; }
+    to { box-shadow: 0 0 30px #ffffff; transform: scale(1.2); }
+}
